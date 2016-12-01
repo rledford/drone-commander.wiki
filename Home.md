@@ -29,6 +29,8 @@ Timeline
 
 Work Orders
 ----
+- Decide on environmental theme
+  * 
 - Move all GameObject management to the GameWorld class
   * Implement adding and removing objects to and from the GameWorld
   * Implement object awareness in GameWorld
@@ -46,3 +48,18 @@ Work Orders
     - Create loop-back logic
     - Create random logic
 - Integrate game objects with movement patterns and path system to use for steering
+- Implement sound
+  * Create Sound object
+    - name-of-file
+    - priority
+    - reference to sound from browser
+  * Create SoundManager
+    - Add Sound objects for the game into a Dictionary (HashMap)
+    - Sound files should have unique names to prevent overwriting
+    - Sounds can be played by calling the SoundManager.play('name-of-sound')
+      * the 'name-of-sound' should not require a file extension
+    - Set cap for max number of sounds to be played at one time
+      * May require to add Priority values to sounds
+      * If a new sound needs to play with max count reached - remove lowest priority
+- Create particle system
+- Create parallax effects
