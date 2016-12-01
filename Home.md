@@ -18,7 +18,8 @@ Timeline
 - Implement basic 'smooth' movement for the player-controlled GameObject: **Complete 29-NOV-16**  
 - Create base Drone class - extended from GameObject - Player controlled:  **Complete 29-NOV-16**  
 - Create Bullet class - extended from GameObject: **Complete 29-NOV-16**  
-- Implement Drone fire rate and shooting Bullets: **Complete 29-NOV-16**  
+- Implement Drone fire rate and shooting Bullets: **Complete 29-NOV-16** 
+- Create GitHub repo: **Complete 29-NOV-16**  
 - Create a Shape class to replace Point array in GameObject:  **Complete 30-NOV-16**  
 - Create PlayerDrone class - move player-specific code from Drone: **Complete 30-NOV-16**  
 - Refine Shape class - add handy static methods - implement scaling: **Complete 01-DEC-16**  
