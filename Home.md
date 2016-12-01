@@ -33,3 +33,16 @@ Work Orders
   * Implement adding and removing objects to and from the GameWorld
   * Implement object awareness in GameWorld
 - Implement a prototype for the collision detection system
+- Create base Upgrade class
+- Implement some basic player upgrades and allow player collide / shoot to obtain
+- Implement spawning of enemies, obstructions, upgrades
+- Create basic movement pattern for enemies
+  * Sine wave pattern with varying amplitudes
+  * Circular but still moving forward - varying radius
+- Create a Path class - will need at least the following
+  * Array of Points that represent destinations to move to
+  * A next() function that will return the next destination based on logic
+    - Create ping-pong logic
+    - Create loop-back logic
+    - Create random logic
+- Integrate game objects with movement patterns and path system to use for steering
