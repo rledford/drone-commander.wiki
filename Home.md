@@ -30,7 +30,7 @@ Timeline
 Work Orders
 ----
 - Decide on environmental theme
-  * 
+  * Some choices: Space, Aliens, Planet Surface, High flying, Low flying, Insects
 - Move all GameObject management to the GameWorld class
   * Implement adding and removing objects to and from the GameWorld
   * Implement object awareness in GameWorld
