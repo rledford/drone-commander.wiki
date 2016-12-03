@@ -34,6 +34,12 @@ Work Orders
 ----
 - Decide on environmental theme
   * Some choices: Space, Aliens, Planet Surface, High flying, Low flying, Insects
+- Design and Implement follow mechanics - usage examples:  
+  * PlayerDrone is accompanied by another Drone object that follows with predefined logic function  
+    - When the player-controlled leader is destroyed, a following Drone takes over  
+  * EnemyDrone groups can be made where the leader has a Path to follow and the others follow it  
+    - Followers will follow the leader using predefined logic function  
+    - When the leader drone is destroyed, it's next follower takes over and continues the Path  
 - Implement a prototype for the collision detection system
 - Create base Upgrade class
 - Implement some basic player upgrades and allow player collide / shoot to obtain
