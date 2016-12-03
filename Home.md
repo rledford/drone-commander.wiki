@@ -26,14 +26,14 @@ Timeline
 - Create GameWorld class - Prepare for management of all game objects: **Complete 01-DEC-16**  
 - Create ShapeHelper class - added static methods for aiding collision detection: **Complete 01-DEC-16**  
 - Begin collision detection system prototype: **Complete 01-DEC-16**  
+- Move all GameObject management to the GameWorld class: **Complete 03-DEC-16**  
+  - Implement adding and removing objects to and from the GameWorld: **Complete 03-DEC-16**  
+- Create CONSTANTS to be used throughout the game **Complete 03-DEC-16**  
 
 Work Orders
 ----
 - Decide on environmental theme
   * Some choices: Space, Aliens, Planet Surface, High flying, Low flying, Insects
-- Move all GameObject management to the GameWorld class
-  * Implement adding and removing objects to and from the GameWorld
-  * Implement object awareness in GameWorld
 - Implement a prototype for the collision detection system
 - Create base Upgrade class
 - Implement some basic player upgrades and allow player collide / shoot to obtain
