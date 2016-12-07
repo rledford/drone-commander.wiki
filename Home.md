@@ -7,7 +7,7 @@ These are what I've used (so far) to aid in the development of this game
 - *React* https://facebook.github.io/react/docs/hello-world.html
 - *StackOverflow* http://stackoverflow.com (who doesn't) - more specifics links as they come along
 - *Line Intersections* http://www.geeksforgeeks.org/check-if-two-given-line-segments-intersect/
-- *HTML Canvas Touch* https://bencentra.com/code/2014/12/05/html5-canvas-touch-events.html
+- *HTML Canvas Touch* https://developer.mozilla.org/en-US/docs/Web/API/Touch_events
 
 Timeline
 ----
