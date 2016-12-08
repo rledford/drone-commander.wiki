@@ -33,6 +33,7 @@ Timeline
 
 Work Orders
 ----
+- Implement object shape-shifting
 - Decide on environmental theme
   * Some choices: Space, Aliens, Planet Surface, High flying, Low flying, Insects
 - Design and Implement follow mechanics - usage examples:  
