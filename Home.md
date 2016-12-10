@@ -31,9 +31,9 @@ Timeline
   - Implement adding and removing objects to and from the GameWorld: **Complete 03-DEC-16**  
 - Create CONSTANTS to be used throughout the game **Complete 03-DEC-16** 
 - Implement a prototype for the collision detection system **Complete 08-DEC-16**  
-- Create basic movement pattern for enemies **Complete 08-DEC-16**  
-  * Sine wave pattern with varying amplitudes **Complete 08-DEC-16**  
-  * Circular but still moving forward - varying radius **Complete 08-DEC-16**  
+- Create basic movement pattern for enemies **Complete 09-DEC-16**  
+  * Sine wave pattern with varying amplitudes **Complete 09-DEC-16**  
+  * Circular but still moving forward - varying radius **Complete 09-DEC-16**  
 
 Work Orders
 ----
