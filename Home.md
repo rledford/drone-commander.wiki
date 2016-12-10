@@ -29,7 +29,11 @@ Timeline
 - Begin collision detection system prototype: **Complete 01-DEC-16**  
 - Move all GameObject management to the GameWorld class: **Complete 03-DEC-16**  
   - Implement adding and removing objects to and from the GameWorld: **Complete 03-DEC-16**  
-- Create CONSTANTS to be used throughout the game **Complete 03-DEC-16**  
+- Create CONSTANTS to be used throughout the game **Complete 03-DEC-16** 
+- Implement a prototype for the collision detection system **Complete 08-DEC-16**  
+- Create basic movement pattern for enemies **Complete 08-DEC-16**  
+  * Sine wave pattern with varying amplitudes **Complete 08-DEC-16**  
+  * Circular but still moving forward - varying radius **Complete 08-DEC-16**  
 
 Work Orders
 ----
@@ -42,13 +46,10 @@ Work Orders
   * EnemyDrone groups can be made where the leader has a Path to follow and the others follow it  
     - Followers will follow the leader using predefined logic function  
     - When the leader drone is destroyed, it's next follower takes over and continues the Path  
-- Implement a prototype for the collision detection system
+
 - Create base Upgrade class
 - Implement some basic player upgrades and allow player collide / shoot to obtain
 - Implement spawning of enemies, obstructions, upgrades
-- Create basic movement pattern for enemies
-  * Sine wave pattern with varying amplitudes
-  * Circular but still moving forward - varying radius
 - Create a Path class - will need at least the following
   * Array of Points that represent destinations to move to
   * A next() function that will return the next destination based on logic
