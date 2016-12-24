@@ -8,6 +8,7 @@ These are what I've used (so far) to aid in the development of this game
 - *StackOverflow* http://stackoverflow.com (who doesn't) - more specifics links as they come along
 - *Line Intersections* http://www.geeksforgeeks.org/check-if-two-given-line-segments-intersect/
 - *HTML Canvas Touch* https://developer.mozilla.org/en-US/docs/Web/API/Touch_events
+- *Rotate Point* http://stackoverflow.com/questions/2259476/rotating-a-point-about-another-point-2d
 
 Timeline
 ----
