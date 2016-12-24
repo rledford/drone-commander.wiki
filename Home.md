@@ -9,6 +9,7 @@ These are what I've used (so far) to aid in the development of this game
 - *Line Intersections* http://www.geeksforgeeks.org/check-if-two-given-line-segments-intersect/
 - *HTML Canvas Touch* https://developer.mozilla.org/en-US/docs/Web/API/Touch_events
 - *Rotate Point* http://stackoverflow.com/questions/2259476/rotating-a-point-about-another-point-2d
+- *Angle to Vector* http://stackoverflow.com/questions/18851761/convert-an-angle-in-degrees-to-a-vector
 
 Timeline
 ----
